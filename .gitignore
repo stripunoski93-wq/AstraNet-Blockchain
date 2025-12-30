@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/
+storage/nfts/*.json
+*.backup
+.DS_Store
+.vscode/
+*.log
+logs/
+tmp/

@@ -1,0 +1,17 @@
+{
+  "networkName": "AstraNet Mainnet",
+  "symbol": "ASTR",
+  "consensus": "PoW",
+  "blockTimeTarget": 10000,
+  "initialDifficulty": 4,
+  "blockReward": 50,
+  "maxSupply": 21000000,
+  "burnPercent": 10,
+  "p2pPort": 6001,
+  "apiPort": 3000,
+  "burnAddress": "0x0000000000000000000000000000000000000000",
+  "genesisAllocation": 2100000,
+  "halvingInterval": 210000,
+  "minTransactionFee": 0.001,
+  "maxBlockSize": 1000
+}

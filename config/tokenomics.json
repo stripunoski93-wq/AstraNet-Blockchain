@@ -1,0 +1,53 @@
+{
+  "token": {
+    "symbol": "ASTR",
+    "name": "AstraNet Token",
+    "decimals": 8,
+    "totalSupply": 21000000,
+    "initialSupply": 2100000,
+    "blockReward": 50,
+    "halvingInterval": 210000,
+    "burnPercentage": 10,
+    "transactionFee": 0.001,
+    "minimumStake": 1000
+  },
+  "distribution": {
+    "mining": 90,
+    "development": 5,
+    "ecosystem": 3,
+    "community": 2
+  },
+  "inflationSchedule": [
+    {
+      "year": 1,
+      "blockReward": 50,
+      "inflationRate": 15.2
+    },
+    {
+      "year": 2,
+      "blockReward": 50,
+      "inflationRate": 12.8
+    },
+    {
+      "year": 3,
+      "blockReward": 25,
+      "inflationRate": 9.4
+    },
+    {
+      "year": 4,
+      "blockReward": 25,
+      "inflationRate": 6.1
+    },
+    {
+      "year": 5,
+      "blockReward": 12.5,
+      "inflationRate": 3.2
+    }
+  ],
+  "burnSchedule": {
+    "automaticBurn": true,
+    "burnFromFees": true,
+    "burnFromRewards": true,
+    "burnAddress": "0x0000000000000000000000000000000000000000"
+  }
+}
